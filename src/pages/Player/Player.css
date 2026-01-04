@@ -1,0 +1,57 @@
+/* Ensure body and html take full height */
+html, body {
+    height: 100%;
+    margin: 0;
+  }
+  
+  /* Player container that takes full height */
+  .player {
+    height: 100vh; /* Ensure full viewport height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+  
+  /* Back arrow styling */
+  .back-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    cursor: pointer;
+    z-index: 10; /* Ensure it stays above other content */
+  }
+  
+  /* YouTube iframe styling */
+  .player-iframe {
+    width: 90%;
+    height: 70vh; /* Set the iframe height to 70% of the viewport */
+    border-radius: 10px;
+    margin-top: 20px;
+   
+    flex-grow: 1; /* Make the iframe stretch to fill the container */
+  }
+  
+  /* Player info section */
+  .player-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 20px ; /* Space between iframe and info */
+     /* Center the text */
+  }
+  .back-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px; /* Explicit height */
+    cursor: pointer;
+    z-index: 1000; /* Make sure it's above other elements */
+    background: rgba(255, 255, 255, 0.5); /* Semi-transparent background for testing */
+  }
+  
+  
